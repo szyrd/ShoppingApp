@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">ShopEase</string>
+    <string name="app_tagline">Your smart shopping companion</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue shopping</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_sign_up">Sign Up</string>
+    <string name="no_account">New here? </string>
+    <string name="already_account">Already have an account? </string>
+    <string name="demo_hint">Demo: username "demo", password "demo"</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="error_fill_all_fields">Please fill in all fields</string>
+
+    <!-- Sign Up -->
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join thousands of happy shoppers</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_new_username">Choose a username</string>
+    <string name="hint_new_password">Create a password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="success_account_created">Account created! Please sign in.</string>
+    <string name="error_username_exists">Username or email already taken</string>
+
+    <!-- Main / Products -->
+    <string name="title_products">Products</string>
+    <string name="title_my_cart">My Cart</string>
+    <string name="title_cart">Shopping Cart</string>
+    <string name="category_all">All</string>
+    <string name="fab_cart">Cart</string>
+    <string name="products_found">%1$d products</string>
+    <string name="no_products">No products found</string>
+    <string name="btn_view_cart">View Cart</string>
+
+    <!-- Cart -->
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="cart_empty_subtitle">Browse products and add items to your cart</string>
+    <string name="btn_clear_cart">Clear Cart</string>
+    <string name="btn_place_order">Proceed to Checkout</string>
+    <string name="btn_my_orders">My Orders</string>
+    <string name="label_cart_total">Order Total</string>
+
+    <!-- Product item -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="add_to_cart_message">%1$s added to cart</string>
+    <string name="price_format">$%1$.2f</string>
+    <string name="total_price_format">Total: $%1$.2f</string>
+    <string name="btn_view_details">View Details</string>
+
+    <!-- Product Details -->
+    <string name="title_product_details">Product Details</string>
+    <string name="label_description">Description</string>
+    <string name="label_category">Category</string>
+    <string name="btn_add_to_cart">Add to Cart</string>
+
+    <!-- Order -->
+    <string name="title_checkout">Checkout</string>
+    <string name="label_order_summary">Order Summary</string>
+    <string name="label_shipping_address">Shipping Address</string>
+    <string name="label_payment">Payment</string>
+    <string name="hint_street">Street address</string>
+    <string name="hint_city">City</string>
+    <string name="hint_state">State / Province</string>
+    <string name="hint_zip">ZIP / Postal code</string>
+    <string name="hint_payment_method">Payment method (Card / Cash)</string>
+    <string name="hint_payment_date">Payment date</string>
+    <string name="btn_place_order_confirm">Place Order</string>
+    <string name="success_order_placed">Order placed successfully!</string>
+    <string name="error_fill_address">Please fill in all address fields</string>
+    <string name="error_fill_payment">Please fill in all payment fields</string>
+    <string name="label_total_amount">Total Amount</string>
+    <string name="label_payment_amount">Amount Due</string>
+
+    <!-- Orders list -->
+    <string name="title_orders">My Orders</string>
+    <string name="title_order_history">Order History</string>
+    <string name="orders_empty">No orders yet</string>
+    <string name="orders_empty_subtitle">Your completed orders will appear here</string>
+    <string name="order_id">Order #%1$d</string>
+    <string name="order_date">Date: %1$s</string>
+    <string name="order_total">Total: $%1$.2f</string>
+    <string name="order_status">%1$s</string>
+    <string name="btn_review">Write Review</string>
+
+    <!-- Profile -->
+    <string name="title_profile">My Profile</string>
+    <string name="label_account_info">Account Info</string>
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="btn_order_history">Order History</string>
+    <string name="btn_sign_out">Sign Out</string>
+    <string name="confirm_sign_out">Signing out…</string>
+
+    <!-- Review -->
+    <string name="title_review">Product Review</string>
+    <string name="label_your_rating">Your Rating</string>
+    <string name="hint_review_comment">Share your experience…</string>
+    <string name="btn_submit_review">Submit Review</string>
+    <string name="success_review_submitted">Review submitted!</string>
+    <string name="label_your_review">Your review</string>
+    <string name="review_display">Rating: %1$.1f/5 — %2$s</string>
+</resources>
